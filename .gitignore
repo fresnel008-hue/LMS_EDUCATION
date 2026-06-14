@@ -1,0 +1,5 @@
+uploads/pdf/*
+uploads/images/*
+!uploads/pdf/.gitkeep
+!uploads/images/.gitkeep
+config/database.php
